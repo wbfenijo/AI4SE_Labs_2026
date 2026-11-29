@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "week08_demo": {
+        "type": "local",
+        "command": ["python3", "Week_08_Dissecting/Assignments/Task_7/echo_mcp.py"],
+        "protocol": "legacy"
+      }
+    }
+  }
+}
