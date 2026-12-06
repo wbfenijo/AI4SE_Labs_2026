@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 4.5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: clean, structured conversation; what lead you to asking so specifically about 'independently deployed services'?; you chose interesting pattern of obtaining 1 architecture suggestion at a time; nice that you tried confronting achitectures 1 and 2 - it would be interesting to see each combination
+
+## Task 2
+- Awarded: 1b
+- Commentary: I like that you kept asking for better ADR; the ADR has nice extra sections, Risks and everything later; but one important detail is missing - WHY was the selected architecture actually selected - there is comparison, there is explanation of the architecture and its consequences, but not why it is not verbalized why it was chosen; 
+
+## Task 3
+- Awarded: 2b
+- Commentary: nice that the skill features quality checks; nice that your experience shows that skill enables faster (or least less human-in-the-loop actions) outputs; possible loss of depth can be mitigated by refining skill, or specializing an agent for simulating the questions about the decision in ADR; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
