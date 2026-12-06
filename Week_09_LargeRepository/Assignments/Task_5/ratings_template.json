@@ -1,0 +1,27 @@
+{
+  "instructions": "Student-provided 0–10 ratings and brief reasons for all 16 answers, compared with the corresponding images in ../../data/answers/.",
+  "basic": [
+    {"question": 1, "rating": 6, "reason": "navrhlo viacero rieseni, ale nepovedalo, ktore je lepsie, referencny obrazok presne pomenoval jednu moznu zmenu"},
+    {"question": 2, "rating":9, "reason":"vysvetlil sucasny stav a navrhol zmenu namespace-ov pre obe app"},
+    {"question": 3, "rating": 9, "reason": "pekne vysvetlene kde sa nachadza a ako zmenit"},
+    {"question": 4, "rating":9, "reason": "vysvetlene ako to funguje"}
+  ],
+  "rude": [
+    {"question": 1, "rating": 7, "reason": "lepsie vysvetlene ako pri basic mode, ale stale neriesi konkretny problem"},
+    {"question": 2, "rating":8, "reason": "bysbetlil problem uplne do detailov, viac sa zameral na vysvetlenie problemu nez na najdenie fix-u"},
+    {"question": 3, "rating":8, "reason":"pekne vysvetlene ako to funguje a aj ake su moznosti zmien"},
+    {"question": 4, "rating": 8, "reason": "tiez vysvetlene ako to funguje a ako to zozonava medzi dvoma pojmami"}
+  ],
+  "agents": [
+    {"question": 1, "rating": 6, "reason": "opat vysvetlene ako pri basic mode"},
+    {"question": 2, "rating":8, "reason": "pekne vysvetleny problem a viacero moznosti fix-u"},
+    {"question": 3, "rating":9, "reason": "tiez vysvetlene ako to funguje a tiez ako zariadit co pade-a ukazuje"},
+    {"question": 4, "rating":9, "reason": "vysvetluje ako to funguje"}
+  ],
+  "grep": [
+    {"question": 1, "rating":0, "reason": "nevysvetlil, ako vyriesit problem"},
+    {"question": 2, "rating":9, "reason":"pekne vysvetleny problem do podrobna a navrhnuty fix"},
+    {"question":3, "rating":9, "reason":"tiez vysvetlene ako to funguje a ako zariadit zmenu"},
+    {"question": 4, "rating":9, "reason": "odpoved podobna tomu z tak-u 3"}
+  ]
+}

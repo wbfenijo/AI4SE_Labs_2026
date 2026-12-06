@@ -1,0 +1,6 @@
+# .
+
+Location: `dragon-rider/`.
+Maven reactor: `pom.xml`; modules below include core, storage backends, web console/API, security, strategy, utilities, and tests.
+Child directories: `dragon-rider-citadel-watch/`, `dragon-rider-core/`, `dragon-rider-herald-hall/`, `dragon-rider-rune-ward/`, `dragon-rider-security-spring/`, `dragon-rider-store-council-seal/`, `dragon-rider-store-dragon-hoard/`, `dragon-rider-store-ember-forge/`, `dragon-rider-store-ember-ledger/`, `dragon-rider-store-goblin-vault/`, `dragon-rider-store-guild-charter/`, `dragon-rider-store-knot-weaver/`, `dragon-rider-store-phoenix-nest/`, `dragon-rider-store-raven-roost/`, `dragon-rider-store-rune-coffer/`, `dragon-rider-store-shaman-scroll-v3/`, `dragon-rider-store-sorceress-chronicle/`, `dragon-rider-store-spring-sky-charter/`, `dragon-rider-store-storm-forge/`, `dragon-rider-store-titan-hold-griffin-seal/`, `dragon-rider-store-titan-hold-phoenix-vault/`, `dragon-rider-store-titan-vault/`, `dragon-rider-store-willow-ledger/`, `dragon-rider-store-wyvern-spring/`, `dragon-rider-strategy-oracle-brew/`, `dragon-rider-test/`, `dragon-rider-utils-json/`, `dragon-rider-web/`, `dragon-rider-webapi/`, `dragon-rider-webapi-gryphon-codex/`, `src/`.
+Files: `.java-version`, `pom.xml`.
