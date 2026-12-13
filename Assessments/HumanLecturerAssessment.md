@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: nice that the skill features quality checks; nice that your experience shows that skill enables faster (or least less human-in-the-loop actions) outputs; possible loss of depth can be mitigated by refining skill, or specializing an agent for simulating the questions about the decision in ADR; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI git commands
+
+## Task 2
+- Awarded: 1b
+- Commentary: AST-based splitting is exactly what we hoped for; fallback to line-based splitting for long chunks is nice addition, and possible context-based information loss is nicely mitigated by the overlap
+
+## Task 3
+- Awarded: 1b
+- Commentary: TF-IDF is an okay choice, but it would have been more interesting to see an embedder model used; same for the storage - vector database would have been more appreciated, even if the project is small
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine is default for embeddings matching, but for a good reason - in most scenarios, it works the best
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that the 'agent' with RAG worked (maybe it would have even without the RAG); nice catch about the test that does not pass; nice that you have tests for your solution
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: resolving dependencies deterministically (probably heuristically constrained by token budget too - main function would likely eventually expand to whole repository, right?) is a great idea, and some budget-constrained vector/BM25 addition is nice; repair loop concludes the flow nicely
