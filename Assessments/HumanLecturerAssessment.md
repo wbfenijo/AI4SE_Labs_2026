@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: resolving dependencies deterministically (probably heuristically constrained by token budget too - main function would likely eventually expand to whole repository, right?) is a great idea, and some budget-constrained vector/BM25 addition is nice; repair loop concludes the flow nicely
+
+# Week 08 Dissecting
+- Awarded: 5b out of 5b
+- Commentary: Rule in agents.md is an interesting concept for me, but seems like it's common for Open Code; my knowledge is that rules go to designated file(s), while agents.md contains non-obvious patterns and information of the repository -> but different harnesses come with different conventions
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 0b
